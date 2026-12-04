@@ -1,0 +1,25 @@
+{
+    "clientes" : [
+        {
+         "nome": "Pedro",
+         "email": "pedro@gmail.com",
+         "telefone": "71 999185248"
+        },
+        {
+         "nome": "Kaiki",
+         "email": "kaiki@gmail.com",
+         "telefone": "71 6666666"
+
+        },
+        {
+         "nome": "Deivide",
+         "email": "deivide@gmail.com",
+         "telefone": "71 88888888"    
+        }
+
+
+
+
+
+    ]
+}
